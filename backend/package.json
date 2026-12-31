@@ -1,0 +1,19 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "echo \"Error: no test specified\" && exit 1",
+    "dev": "echo \"Error: no test specified\" && exit 1",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "typecheck": "echo \"Error: no test specified\" && exit 1"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "~7.1.2"
+  }
+}
