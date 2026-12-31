@@ -6,6 +6,7 @@ export interface IRegisterUserInput {
   name: string;
   email: string;
 }
+
 export class RegisterUserUseCase {
   private readonly repository: UserRepository;
 
@@ -14,7 +15,7 @@ export class RegisterUserUseCase {
   }
 
   async execute(input: IRegisterUserInput): Promise<UserEntity> {
-    const newUser = UserEntity.create(input);
+    const newUser = UserEntity.create({ name: input.name, email: input.email });
 
     if (await this.repository.findByEmail(newUser.email)) {
       throw new ConflictError('Email already exists');
