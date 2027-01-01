@@ -1,10 +1,11 @@
 import { UserEntity } from '#users/domain/entities/user.entity.ts';
 
 describe('UserEntity', () => {
-  const userMock: UserEntity = {
+  const userMock = {
     name: 'Ana López',
     email: 'ana@example.com',
   };
+
   test('should create user and normalize name and email', () => {
     const userCreated = UserEntity.create({
       name: `  ${userMock.name}   `,
