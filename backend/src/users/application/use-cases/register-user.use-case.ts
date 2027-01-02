@@ -1,6 +1,6 @@
 import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
 import { UserEntity } from '#users/domain/entities/user.entity.ts';
-import type { UserRepository } from '#users/domain/repositories/user.repository.ts';
+import type { IUserRepository } from '#users/domain/repositories/user.repository.ts';
 
 export interface IRegisterUserInput {
   name: string;
@@ -8,9 +8,9 @@ export interface IRegisterUserInput {
 }
 
 export class RegisterUserUseCase {
-  private readonly repository: UserRepository;
+  private readonly repository: IUserRepository;
 
-  constructor(repository: UserRepository) {
+  constructor(repository: IUserRepository) {
     this.repository = repository;
   }
 
