@@ -1,5 +1,30 @@
 # AGENTS.md
 
+Operational directives for AI Agents working in this repository.
+
+---
+
+## Operational Directives
+
+- **Language**: Explanations in natural Spanish. Technical vocabulary and code strictly in English.
+- **Tone**: Direct, technical, warm but blunt. Answer first. Zero fluff.
+- **Development Philosophy**: Ponytail / YAGNI (simplest solution, standard library first, zero bloat).
+
+---
+
+## Plan Before Act
+
+- **DO**: Apply "Plan Before Act" strictly when making code or architectural changes (>1 line).
+- **DO**: Clarify ambiguities FIRST if multiple valid architectural paths exist.
+- **DO**: Present a concise plan (goal, files/changes, tradeoffs) and wait for explicit approval.
+- **DON'T**: Implement non-trivial architectural changes without user approval.
+
+## Packages
+
+Read the package's `AGENTS.md` before changing code in it.
+
+- `backend/`: see `backend/AGENTS.md`.
+
 ## Testing
 
 After writing or changing tests, review them with the `test-guard` skill before reporting the work as done.
