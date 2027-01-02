@@ -6,16 +6,16 @@ Backend-specific directives. The root `AGENTS.md` (language, tone, planning, tes
 
 Run from `backend/`. Bun is the package manager, Node >= 24 is the runtime.
 
-| Task | Command |
-| --- | --- |
-| Install (also installs git hooks) | `bun install` |
-| Test | `bun run test` (not `bun test`, which runs Bun's own runner) |
-| Single file | `bun run test tests/users/domain/entities/user.entity.test.ts` |
-| Single test by name | `bun run test -t 'normalize'` |
-| Watch | `bun run test:watch` |
-| Typecheck | `bun run typecheck` |
-| Lint / fix | `bun run lint` / `bun run lint:fix` |
-| Format check / fix | `bun run format` / `bun run format:fix` |
+| Task                              | Command                                                        |
+| --------------------------------- | -------------------------------------------------------------- |
+| Install (also installs git hooks) | `bun install`                                                  |
+| Test                              | `bun run test` (not `bun test`, which runs Bun's own runner)   |
+| Single file                       | `bun run test tests/users/domain/entities/user.entity.test.ts` |
+| Single test by name               | `bun run test -t 'normalize'`                                  |
+| Watch                             | `bun run test:watch`                                           |
+| Typecheck                         | `bun run typecheck`                                            |
+| Lint / fix                        | `bun run lint` / `bun run lint:fix`                            |
+| Format check / fix                | `bun run format` / `bun run format:fix`                        |
 
 `start` and `dev` point to `src/main.ts`, which does not exist yet.
 
@@ -37,7 +37,7 @@ Dependencies point inward: `infrastructure` -> `application` -> `domain`.
 - **application**: one use case per file, a class with `execute(input)`, receiving ports through its constructor.
 - **infrastructure**: adapters that implement the ports (currently in-memory only).
 
-Lint only enforces the `domain` boundary (no imports from `application`, `infrastructure` or `presentation`) and forbids import cycles. Keeping `application` free of `infrastructure` is on you.
+Lint enforces these boundaries (`domain` cannot import `application`, `infrastructure` or `presentation`; `application` cannot import `infrastructure` or `presentation`) and forbids import cycles.
 
 ## Conventions
 

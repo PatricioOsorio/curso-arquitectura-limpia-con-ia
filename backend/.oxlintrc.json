@@ -24,6 +24,17 @@
           }
         ]
       }
+    },
+    {
+      "files": ["src/*/application/**"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": ["**/infrastructure/**", "**/presentation/**"]
+          }
+        ]
+      }
     }
   ]
 }
