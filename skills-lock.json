@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "find-skills": {
+      "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+      "computedHash": "dbae978a235df400b15918518c12b274a8d31665b0f4114ecfd1154d0e5d6ae1",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "test-guard": {
+      "commit": "95a54f2e366aafa0c2fd5fb7ee7e9c18e6779bee",
+      "computedHash": "28b689b12d8360773437c29b3d38957e2c3f6fb7164620b34ccc87237391614c",
+      "skillPath": "skills/test-guard/SKILL.md",
+      "source": "amElnagdy/guard-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
